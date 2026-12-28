@@ -25,3 +25,9 @@ K=7 was chosen by 5-fold cross-validation on the training data only, so it is th
 ## Part 11: Effect of scaling
 Without scaling, test accuracy drops to about 0.930, 0.912 and 0.930 for K=3, 5 and 7.
 This fits my Part 4 prediction: large-valued features such as area dominate the distance.
+
+## Conclusion
+My KNN class gave the same predictions as scikit-learn for every K tested.
+Cross-validation selected K=7, which reached about 0.974 test accuracy.
+Scaling improved accuracy, because without it large-valued features dominate the distance.
+Very large K values can oversimplify, so K should be chosen with cross-validation.
