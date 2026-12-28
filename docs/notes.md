@@ -12,3 +12,7 @@ Without scaling, I predict `mean area` will affect the distance far more.
 - `votes = np.bincount(self.y[nearest])`: count how many of those neighbours belong to each class.
 - `predictions.append(votes.argmax())`: choose the class with most votes; a tie goes to the smaller label (0, malignant).
 - `return np.array(predictions)`: return all answers as an array.
+
+## Part 9: Why is training accuracy perfect at K=1?
+Each training sample's nearest neighbour is itself (distance 0), so it gets its own label back.
+This does not show that the model will do equally well on new data.
