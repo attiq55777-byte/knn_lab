@@ -16,3 +16,8 @@ Without scaling, I predict `mean area` will affect the distance far more.
 ## Part 9: Why is training accuracy perfect at K=1?
 Each training sample's nearest neighbour is itself (distance 0), so it gets its own label back.
 This does not show that the model will do equally well on new data.
+
+## Part 10: Why report K=7 and not K=3?
+K=3 scores highest on the test set, but choosing K that way uses the test set for tuning,
+so its score would no longer be a fair estimate for unseen data.
+K=7 was chosen by 5-fold cross-validation on the training data only, so it is the one to report.
