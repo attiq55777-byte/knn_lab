@@ -21,3 +21,7 @@ This does not show that the model will do equally well on new data.
 K=3 scores highest on the test set, but choosing K that way uses the test set for tuning,
 so its score would no longer be a fair estimate for unseen data.
 K=7 was chosen by 5-fold cross-validation on the training data only, so it is the one to report.
+
+## Part 11: Effect of scaling
+Without scaling, test accuracy drops to about 0.930, 0.912 and 0.930 for K=3, 5 and 7.
+This fits my Part 4 prediction: large-valued features such as area dominate the distance.
